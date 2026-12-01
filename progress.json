@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-26T15:05:26.603Z",
+  "generated_at": "2026-12-01T10:51:21.240Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -106,7 +106,7 @@
       "url": "https://www.deep-ml.com/math-problems/409",
       "path": "math/0409-schur-complements-and-the-partitioned-inverse",
       "first_solved_at": "2026-11-26T15:05:23.328Z",
-      "last_pushed_at": "2026-11-26T15:05:23.328Z"
+      "last_pushed_at": "2026-12-01T10:51:18.667Z"
     }
   }
 }
